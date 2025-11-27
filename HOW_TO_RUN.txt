@@ -1,0 +1,34 @@
+====================================
+HOW TO RUN - SIMPLE 3-FILE DEMO
+====================================
+
+3 files working together:
+1. index.html  - Structure
+2. style.css   - Styling
+3. script.js   - Behavior
+
+================================
+RUN IT
+================================
+
+Option 1: Double-click index.html
+
+Option 2: Local server
+   cd "C:\Users\Alaa M. Jaish\Desktop\Programming\Agentic_JOURNEY\Youtube"
+   python -m http.server 8000
+   Open: http://localhost:8000
+
+================================
+FOR VIDEO
+================================
+
+- Show the 3 files in IDE
+- Click counter, watch it update
+- Change CSS color (line 4) and reload
+- Change button text in HTML and reload
+- Explain: 3 files talking to each other
+
+================================
+STOP SERVER
+================================
+Ctrl + C
